@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zomato Clone</title>
+  
+
+  <link rel="stylesheet" href="./style.css">
+  
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav class="navbar">
+
+    <div class="logo">
+      zomato
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Restaurants</a></li>
+      <li><a href="#">Offers</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="right-nav">
+
+      <button class="dark-btn" onclick="toggleDarkMode()">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+      <div class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <div class="overlay">
+
+      <h1>Discover the best food & drinks</h1>
+
+      <p>Order food from top restaurants near you</p>
+
+      <div class="search-box">
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search restaurants..."
+        />
+
+        <button onclick="searchRestaurant()">
+          Search
+        </button>
+
+      </div>
+
+      <div class="extra-buttons">
+
+        <button onclick="sortRestaurants()">
+          Sort By Rating
+        </button>
+
+        <button onclick="showFavorites()">
+          Favorites
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Categories -->
+
+  <section class="categories">
+
+    <div class="category active">
+      All
+    </div>
+
+    <div class="category">
+      Pizza
+    </div>
+
+    <div class="category">
+      Burgers
+    </div>
+
+    <div class="category">
+      Biryani
+    </div>
+
+    <div class="category">
+      Healthy
+    </div>
+
+  </section>
+
+  <!-- Restaurants -->
+
+  <section class="restaurant-section">
+
+    <h2>Popular Restaurants</h2>
+
+    <div class="restaurant-container" id="restaurantContainer">
+
+      <!-- Card -->
+
+      <div class="card">
+
+        <img
+          src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+          alt=""
+        >
+
+        <div class="card-content">
+
+          <h3>Pizza Hut</h3>
+
+          <p>Italian, Fast Food</p>
+
+          <div class="bottom">
+
+            <span>⭐ 4.2</span>
+
+            <button class="fav-btn">
+              ♡
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card -->
+
+      <div class="card">
+
+        <img
+          src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800"
+          alt=""
+        >
+
+        <div class="card-content">
+
+          <h3>Burger King</h3>
+
+          <p>Burgers, Snacks</p>
+
+          <div class="bottom">
+
+            <span>⭐ 4.1</span>
+
+            <button class="fav-btn">
+              ♡
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card -->
+
+      <div class="card">
+
+        <img
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"
+          alt=""
+        >
+
+        <div class="card-content">
+
+          <h3>Biryani House</h3>
+
+          <p>Indian, Biryani</p>
+
+          <div class="bottom">
+
+            <span>⭐ 4.8</span>
+
+            <button class="fav-btn">
+              ♡
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card -->
+
+      <div class="card">
+
+        <img
+          src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800"
+          alt=""
+        >
+
+        <div class="card-content">
+
+          <h3>Healthy Bowl</h3>
+
+          <p>Healthy Food</p>
+
+          <div class="bottom">
+
+            <span>⭐ 4.5</span>
+
+            <button class="fav-btn">
+              ♡
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    
+
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
